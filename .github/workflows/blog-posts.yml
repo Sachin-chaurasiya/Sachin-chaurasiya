@@ -1,0 +1,21 @@
+name: Latest blog posts
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 0 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: 'https://sachinchaurasiya.dev/blog/rss.xml'
+          max_post_count: 5
+          template: '- [$title]($url) · $date $newline'
+          date_format: 'mmm d, yyyy'
