@@ -1,243 +1,30 @@
+# Hi, I'm Sachin 👋
 
+**AI & Product Engineer · Founding Engineer at [Isotopes AI](https://isotopes.ai/), building aidnn**
 
+I build AI products end to end, from the agents to the interface people use. Right now that's [aidnn](https://isotopes.ai/): the system of intelligence between a company's systems of record and its decisions.
 
-# About me
-Product Engineer with 5+ years of experience building scalable, performant, and user-centric products. I enjoy solving complex problems, bringing clarity to ambiguity, and turning ideas into high-quality execution.
+Over 5+ years of full-stack work, I've learned to bring clarity to ambiguity, design thoughtful systems, and care deeply about the details. Outside work, I write about engineering and contribute to open source.
 
-My strength lies in simplifying complexity, designing thoughtful systems, and collaborating across functions to build products that are both technically strong and valuable for users. I care deeply about performance, usability, and the overall product experience.
+🌐 [sachinchaurasiya.dev](https://sachinchaurasiya.dev/) · ✍️ [Blog](https://sachinchaurasiya.dev/blog) · 💼 [LinkedIn](https://www.linkedin.com/in/sachin-chaurasiya) · 𝕏 [@sachindotcom](https://x.com/sachindotcom) · 📧 sachinchaurasiya.dev@gmail.com
 
-I’ve worked closely with designers, backend engineers, and cross-functional teams to deliver reliable, intuitive solutions. I also enjoy mentoring engineers, sharing knowledge, and helping teams move faster with more clarity.
+## What I'm working on
 
-Outside of work, I write about engineering, contribute to open source, and explore ideas around building better products and systems.
+- ✨ **[aidnn](https://isotopes.ai/)**: verified answers from the data a company already runs, getting sharper with every correction its experts make.
+- ✨ **[dump-ai](https://dump.sachinchaurasiya.dev/)**: a CLI that captures raw developer thoughts, typed or spoken, and analyzes them with AI when you're ready.
 
-Open to connecting with people who care about thoughtful engineering, product thinking, and meaningful work.
+## Open source
 
-Contact: sachinchaurasiya.dev@gmail.com
+Contributed to [OpenMetadata](https://github.com/open-metadata/OpenMetadata), [ReactPlay](https://github.com/reactplay), [Skyflo](https://github.com/skyflo-ai/skyflo) and [Code Snippet Builder](https://snippetbuilder.sachinchaurasiya.dev/). Built [Hashnode Blog Action](https://github.com/Sachin-chaurasiya/hashnode-blog-action). More on [my open source page](https://sachinchaurasiya.dev/open-source).
 
-<ul>
-  <li>
-    <a href="https://www.linkedin.com/in/sachin-chaurasiya">
-      LinkedIn
-    </a>
-  </li>
+## Latest blog posts ✍️
 
-  <li>
-    <a href="https://twitter.com/sachindotcom">
-      Twitter
-    </a>
-  </li>
+<!-- BLOG-POST-LIST:START -->
+- [Who Is It For? What's the Outcome?](https://sachinchaurasiya.dev/blog/who-is-it-for-whats-the-outcome) · Dec 4, 2026
+- [Open Source is Not Just for Hacktoberfest](https://sachinchaurasiya.dev/blog/open-source-is-not-just-for-hacktoberfest) · Dec 30, 2025
+- [The #1 Skill Most Developers Miss When Using AI Coding Agents](https://sachinchaurasiya.dev/blog/the-1-skill-most-developers-miss-when-using-ai-coding-agents) · Dec 27, 2025
+- [How to Build Production-Grade Agentic AI](https://sachinchaurasiya.dev/blog/how-to-build-production-grade-agentic-ai) · Dec 21, 2025
+- [How to use canvas in Web Workers with OffscreenCanvas](https://sachinchaurasiya.dev/blog/how-to-use-canvas-in-web-workers-with-offscreencanvas) · May 25, 2025
+<!-- BLOG-POST-LIST:END -->
 
-  <li>
-    <a href="https://blog.sachinchaurasiya.dev/">
-      Blog
-    </a>
-  </li>
-
-  <li>
-    <a href="https://dev.to/sachinchaurasiya">
-      Dev.to
-    </a>
-  </li>
-
-  <li>
-    <a href="https://peerlist.io/sachin87">
-      Peerlist
-    </a>
-  </li>
-</ul>
-
-
-# What I’m Working On
-✨ Building [aidnn](https://isotopes.ai/) - Agentic AI for Decisions, Not Duels, with Data
-
-✨ Building Open Source [AI Agent for Cloud & DevOps.](https://github.com/skyflo-ai/skyflo)
-
-✨ Open Source: Contributing to [Code Snippet Builder](https://snippetbuilder.sachinchaurasiya.dev/), [Hashnode Blog Action](https://github.com/Sachin-chaurasiya/hashnode-blog-action) , [OpenMetadata](https://github.com/open-metadata), and [ReactPlay](https://github.com/reactplay)
-
-✨ Sharing Knowledge: Writing technical articles to share what I learn with others.
-
- <!-- # NPM Packages Published by Me
-![npm](https://img.shields.io/npm/dt/github-user-contribution-summary?label=github-user-contribution-summary&style=plastic)
-![npm](https://img.shields.io/npm/dt/sso-clients?label=sso-clients&style=plastic) 
-![npm](https://img.shields.io/npm/dt/@sachin-chaurasiya/blockeditor?label=@sachin-chaurasiya/blockeditor&style=plastic)
- -->
-
-<!-- # Languages and Tools -->
-
-<!-- <table align="center">
-  <tr>
-    <td align="center" width="96">
-     <a href="#" target="_blank">
-      <img src="https://sachinchaurasiya.dev/static/media/html5-original-wordmark.ed5a66323fb7466700b1b551dcf00ea5.svg" title="HTML5" alt="html5" width="40" height="40"/> 
-    </a>
-    <br/>HTML5
-   </td>
-   <td align="center" width="96">
-    <a href="#" target="_blank"> 
-     <img src="https://sachinchaurasiya.dev/static/media/css3-original.39769a8bd378bf410d6b381a8d88fa35.svg" alt="css3" width="40" height="40"/> 
-    </a>
-    <br/>CSS3
-   </td>
-   <td align="center" width="96">
-      <a href="#">
-        <img src="https://sachinchaurasiya.dev/static/media/tailwindcss-original-wordmark.17d6eba74d834bf0ee85aa51e8f4e81c.svg" width="48" height="48" alt="TailwindCSS" />
-      </a>
-      <br>TailwindCSS
-    </td>
-   <td align="center" width="96">
-      <a href="#">
-        <img src="https://sachinchaurasiya.dev/static/media/javascript-original.4c1b5332c1b1057928f6f06cf972c91c.svg" width="48" height="48" alt="JavaScript" />
-      </a>
-      <br>JavaScript
-    </td>
-    <td align="center" width="96">
-      <a href="#">
-        <img src="https://sachinchaurasiya.dev/static/media/typescript-original.8d9549db1a0f5d73a35aa5dab48a09f9.svg" width="48" height="48" alt="TypeScript" />
-      </a>
-      <br>TypeScript
-    </td>
-   <td align="center" width="96">
-      <a href="#">
-        <img src="https://sachinchaurasiya.dev/static/media/react-original-wordmark.7c8375868df8c536ab4f2d4078519904.svg" width="48" height="48" alt="React" />
-      </a>
-      <br>React JS
-    </td> 
-    <td align="center" width="96">
-      <a href="#">
-        <img src="https://sachinchaurasiya.dev/static/media/nextjs-original-wordmark.87c6bb812d14217a2f68856845c6f754.svg" width="48" height="48" alt="NextJs" />
-      </a>
-      <br>NextJs
-    </td> 
-   <td align="center" width="96">
-      <a href="#" >
-        <img src="https://user-images.githubusercontent.com/59080942/235137952-e9a59e3a-a0ee-4054-94d8-473320ed7a6d.png" width="48" height="48" alt="AntD" />
-      </a>
-      <br>AntD
-    </td>
-  </tr>
-  <tr> 
-   <td align="center" width="96">
-      <a href="#">
-        <img src="https://sachinchaurasiya.dev/static/media/jest-plain.19f1f902afdd6d48345325d83d8ed33b.svg" width="48" height="48" alt="Jest" />
-      </a>
-      <br>Jest
-    </td>
-   <td align="center" width="96">
-      <a href="#">
-        <img src="https://github.com/Sachin-chaurasiya/Sachin-chaurasiya/assets/59080942/d18c23bb-2237-481f-aea2-fa8a951fe890" width="48" height="48" alt="Cypress" />
-      </a>
-      <br>Cypress
-    </td>
-   <td align="center" width="96">
-      <a href="#">
-        <img src="https://sachinchaurasiya.dev/static/media/nodejs-original-wordmark.8629b14e617e5ef13fedea0da8235e11.svg" alt="NodeJs" />
-      </a>
-      <br>NodeJs
-    </td>
-   <td align="center" width="96">
-      <a href="#">
-        <img src="https://sachinchaurasiya.dev/static/media/express-original-wordmark.85a49c648d6d91844db838951511ea8c.svg" width="45" height="45" alt="Express" />
-      </a>
-      <br>Express
-    </td>
-     <td align="center" width="96"> 
-      <a href="#" >
-        <img src="https://sachinchaurasiya.dev/static/media/mongodb-original-wordmark.37c254895b58a4072247e428fc867bbe.svg" width="48" height="48" alt="Mongo DB" />
-      </a>
-      <br>MongoDB
-    </td>
-   <td align="center"  width="96">
-      <a href="#">
-        <img src="https://sachinchaurasiya.dev/static/media/mysql-original-wordmark.de1f441d77fea35c2d6e1338f3cc540a.svg" width="48" height="48" alt="Mysql" />
-      </a>
-      <br>MySQL
-   </td>
-   <td align="center"  width="96">
-      <a href="#">
-        <img src="https://sachinchaurasiya.dev/static/media/postgresql-original-wordmark.7f69300e20bea0f64899de4d79a5f0d3.svg" width="48" height="48" alt="PostgreSQL" />
-      </a>
-      <br>PostgreSQL
-   </td>
-   <td align="center"  width="96">
-      <a href="#">
-        <img src="https://sachinchaurasiya.dev/static/media/docker-original-wordmark.fcfc19cca40e18dde628b0ae8ddc6b26.svg" width="48" height="48" alt="Docker" />
-      </a>
-      <br>Docker
-   </td>
-  </tr>
-
-   <tr>
-    <td align="center" width="96">
-      <a href="#" >
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Git_icon.svg/1200px-Git_icon.svg.png" width="48" height="48" alt="Git" />
-      </a>
-      <br>Git
-    </td>
-   <td align="center" width="96">
-      <a href="#">
-        <img src="https://sachinchaurasiya.dev/static/media/github-original-wordmark.aca0843252807bb6d1229e8179a46676.svg" width="48" height="48" alt="GitHub" />
-      </a>
-      <br>GitHub
-   </td>
-    <td align="center"  width="96">
-      <a href="#">
-        <img src="https://sachinchaurasiya.dev/static/media/markdown-original.48b5a30949e88cfecfeb56bf48843980.svg" width="48" height="48" alt="Markdown" />
-      </a>
-      <br>Markdown
-   </td>
-    <td align="center" width="96">
-      <a href="#" >
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/GraphQL_Logo.svg/2048px-GraphQL_Logo.svg.png" width="48" height="48" alt="GraphQL" />
-      </a>
-      <br>GraphQL
-    </td>
-       <td align="center" width="96">
-      <a href="#" >
-        <img src="https://user-images.githubusercontent.com/59080942/235138549-1de046a5-8e4b-4478-9e0a-8969b99bd851.png" width="100%" height="48" alt="Chakra Ui" />
-      </a>
-      <br>Chakra UI
-    </td>
-  </tr>
-    
-</table> -->
-
-<!-- # Github Stats
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Sachin-chaurasiya&column=8&margin-w=15&margin-h=15&theme=dracula)](https://github.com/Sachin-chaurasiya)
-
-# -->
-
-<!-- <div align="center"> -->
-  <!-- <img src="https://github-readme-stats.vercel.app/api?username=Sachin-chaurasiya&show_icons=true&theme=dracula" /> -->
-<!--   <img width="48%" src="http://github-readme-streak-stats.herokuapp.com?user=Sachin-chaurasiya&theme=dracula&hide_border=true" /> -->
-<!-- </div> -->
-
-<!-- <br/><br/> -->
-
-<!-- [![Sachin’s github activity graph](https://activity-graph.herokuapp.com/graph?username=Sachin-chaurasiya&theme=dracula)](https://github.com/Sachin-chaurasiya) -->
-
-<!-- [![@sachinchaurasiya87's Holopin board](https://holopin.io/api/user/board?user=sachinchaurasiya87)](https://holopin.io/@sachinchaurasiya87) -->
-
-<!-- [![An image of @sachinchaurasiya's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/sachinchaurasiya)](https://holopin.io/@sachinchaurasiya) -->
-
-# Recent Blog Posts ✍️
-
-<!-- HASHNODE_BLOG:START -->
-<p align="left"><a href="https://blog.sachinchaurasiya.dev/open-source-is-not-just-for-hacktoberfest" title="Open Source is Not Just for Hacktoberfest"><img src="https://cdn.hashnode.com/res/hashnode/image/upload/v1766918270549/e56e2f46-cb23-4e5a-b42e-ade6a8b67ec6.png" alt="Open Source is Not Just for Hacktoberfest" width="300px" align="left" /></a><a href="https://blog.sachinchaurasiya.dev/open-source-is-not-just-for-hacktoberfest" title="Open Source is Not Just for Hacktoberfest"><strong>Open Source is Not Just for Hacktoberfest</strong></a><div><strong>December 30, 2025</strong></div><br/>Every October, the developer community buzzes with Hacktoberfest energy. PRs fly, t-shirts are earned, and GitHub turns green. But here's what nobody talks about: what happens in November?
-For most co...</p><br/><br/>
-
-<p align="left"><a href="https://blog.sachinchaurasiya.dev/the-1-skill-most-developers-miss-when-using-ai-coding-agents" title="The #1 Skill Most Developers Miss When Using AI Coding Agents"><img src="https://cdn.hashnode.com/res/hashnode/image/upload/v1766839263118/36844264-d28a-4869-b17e-9d16aab8ba4b.png" alt="The #1 Skill Most Developers Miss When Using AI Coding Agents" width="300px" align="left" /></a><a href="https://blog.sachinchaurasiya.dev/the-1-skill-most-developers-miss-when-using-ai-coding-agents" title="The #1 Skill Most Developers Miss When Using AI Coding Agents"><strong>The #1 Skill Most Developers Miss When Using AI Coding Agents</strong></a><div><strong>December 27, 2025</strong></div><br/>The debate over AI coding agents is missing the most important factor. It’s not about prompt engineering, it’s about understanding the context window.
-Developers are divided. One side claims coding ag...</p><br/><br/>
-
-<p align="left"><a href="https://blog.sachinchaurasiya.dev/how-to-build-production-grade-agentic-ai" title="How to Build Production-Grade Agentic AI"><img src="https://cdn.hashnode.com/res/hashnode/image/upload/v1766323471211/3e6abf07-ffd4-43e7-aa75-5c991b7ccaf7.png" alt="How to Build Production-Grade Agentic AI" width="300px" align="left" /></a><a href="https://blog.sachinchaurasiya.dev/how-to-build-production-grade-agentic-ai" title="How to Build Production-Grade Agentic AI"><strong>How to Build Production-Grade Agentic AI</strong></a><div><strong>December 21, 2025</strong></div><br/>Agentic AI is everywhere right now.
-Everyone is building agents, demos, and workflows, but very few of them are production-ready.
-I recently read a research paper on designing, developing, and deployi...</p><br/><br/>
-
-<p align="left"><a href="https://blog.sachinchaurasiya.dev/how-to-use-canvas-in-web-workers-with-offscreencanvas" title="How to use canvas in Web Workers with OffscreenCanvas"><img src="https://cdn.hashnode.com/res/hashnode/image/upload/v1746296838460/c5b3ae72-1abf-4783-9933-3a42eb0deb07.png" alt="How to use canvas in Web Workers with OffscreenCanvas" width="300px" align="left" /></a><a href="https://blog.sachinchaurasiya.dev/how-to-use-canvas-in-web-workers-with-offscreencanvas" title="How to use canvas in Web Workers with OffscreenCanvas"><strong>How to use canvas in Web Workers with OffscreenCanvas</strong></a><div><strong>May 25, 2025</strong></div><br/>Lately, I have been working on a feature to capture images from media streams and scale them down to reduce their size. This helps save storage and reduce costs before uploading the images to a storag...</p><br/><br/>
-
-<p align="left"><a href="https://blog.sachinchaurasiya.dev/why-strong-basics-matter-in-the-ai-era" title="Why Strong Basics Matter in the AI Era"><img src="https://cdn.hashnode.com/res/hashnode/image/upload/v1743443051544/b069f65f-9071-46d8-b7cf-5fef5fd4052a.png" alt="Why Strong Basics Matter in the AI Era" width="300px" align="left" /></a><a href="https://blog.sachinchaurasiya.dev/why-strong-basics-matter-in-the-ai-era" title="Why Strong Basics Matter in the AI Era"><strong>Why Strong Basics Matter in the AI Era</strong></a><div><strong>March 31, 2025</strong></div><br/>AI tools have changed how we build software. They can write code, fix bugs, and even help understand large codebases. But as AI gets better, one thing remains true: the better the input, the better th...</p><br/><br/>
-
-<p align="left"><a href="https://blog.sachinchaurasiya.dev/how-web-worker-works-with-a-practical-example" title="How web worker works with a practical example"><img src="https://cdn.hashnode.com/res/hashnode/image/upload/v1740304339137/916aa4ae-9ec2-4afc-8ca4-504a75e585ae.png" alt="How web worker works with a practical example" width="300px" align="left" /></a><a href="https://blog.sachinchaurasiya.dev/how-web-worker-works-with-a-practical-example" title="How web worker works with a practical example"><strong>How web worker works with a practical example</strong></a><div><strong>February 23, 2025</strong></div><br/>Ever noticed a webpage freezing during a heavy task? This happens because JavaScript runs on a single thread by default, causing a bad user experience. Users can't interact and have to wait until the ...</p><br/><br/>
-
-
-<!-- HASHNODE_BLOG:END -->
+➡️ [All posts](https://sachinchaurasiya.dev/blog)
