@@ -20,10 +20,10 @@ Contributed to [OpenMetadata](https://github.com/open-metadata/OpenMetadata), [R
 ## Latest blog posts ✍️
 
 <!-- BLOG-POST-LIST:START -->
-- [Who Is It For? What&#39;s the Outcome?](https://sachinchaurasiya.dev/blog/who-is-it-for-whats-the-outcome/) · Dec 4, 2026
-- [Open Source is Not Just for Hacktoberfest](https://sachinchaurasiya.dev/blog/open-source-is-not-just-for-hacktoberfest/) · Dec 30, 2025
-- [The #1 Skill Most Developers Miss When Using AI Coding Agents](https://sachinchaurasiya.dev/blog/the-1-skill-most-developers-miss-when-using-ai-coding-agents/) · Dec 27, 2025
-- [How to Build Production-Grade Agentic AI](https://sachinchaurasiya.dev/blog/how-to-build-production-grade-agentic-ai/) · Dec 21, 2025
-- [How to use canvas in Web Workers with OffscreenCanvas](https://sachinchaurasiya.dev/blog/how-to-use-canvas-in-web-workers-with-offscreencanvas/) · May 25, 2025<!-- BLOG-POST-LIST:END -->
+- [Who Is It For? What&#39;s the Outcome?](https://sachinchaurasiya.dev/blog/who-is-it-for-whats-the-outcome) · Dec 4, 2026
+- [Open Source is Not Just for Hacktoberfest](https://sachinchaurasiya.dev/blog/open-source-is-not-just-for-hacktoberfest) · Dec 30, 2025
+- [The #1 Skill Most Developers Miss When Using AI Coding Agents](https://sachinchaurasiya.dev/blog/the-1-skill-most-developers-miss-when-using-ai-coding-agents) · Dec 27, 2025
+- [How to Build Production-Grade Agentic AI](https://sachinchaurasiya.dev/blog/how-to-build-production-grade-agentic-ai) · Dec 21, 2025
+- [How to use canvas in Web Workers with OffscreenCanvas](https://sachinchaurasiya.dev/blog/how-to-use-canvas-in-web-workers-with-offscreencanvas) · May 25, 2025<!-- BLOG-POST-LIST:END -->
 
 ➡️ [All posts](https://sachinchaurasiya.dev/blog)
